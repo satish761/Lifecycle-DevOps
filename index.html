@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DevOps Lifecycle Diagram</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9fafb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  .container {
+    width: 90%;
+    max-width: 800px;
+  }
+  h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+  }
+  svg {
+    width: 100%;
+    height: auto;
+  }
+  .stage {
+    fill: #3498db;
+    stroke: #2980b9;
+    stroke-width: 3;
+    cursor: default;
+    transition: transform 0.3s ease;
+  }
+  .stage:hover {
+    fill: #2980b9;
+    transform: scale(1.1);
+  }
+  text {
+    font-weight: 600;
+    fill: #fff;
+    user-select: none;
+  }
+  .label-box {
+    font-weight: 500;
+    fill: #2c3e50;
+    font-size: 0.9rem;
+  }
+  .arrow {
+    fill: none;
+    stroke: #34495e;
+    stroke-width: 2.5;
+    marker-end: url(#arrowhead);
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>DevOps Lifecycle</h1>
+    <svg viewBox="0 0 800 600" role="img" aria-label="DevOps lifecycle diagram illustrating the stages Plan, Develop, Build, Test, Release, Deploy, Operate, and Monitor.">
+      <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="7" 
+          refX="10" refY="3.5" orient="auto" fill="#34495e">
+          <polygon points="0 0, 10 3.5, 0 7" />
+        </marker>
+        <filter id="shadow" x="-20%" y="-20%" width="150%" height="150%">
+          <feDropShadow dx="1" dy="1" stdDeviation="1.2" flood-color="#555"/>
+        </filter>
+      </defs>
+
+      <!-- Circles for stages -->
+      <circle class="stage" cx="400" cy="100" r="50" />
+      <circle class="stage" cx="580" cy="195" r="50" />
+      <circle class="stage" cx="650" cy="380" r="50" />
+      <circle class="stage" cx="580" cy="570" r="50" />
+      <circle class="stage" cx="400" cy="660" r="50" />
+      <circle class="stage" cx="220" cy="570" r="50" />
+      <circle class="stage" cx="150" cy="380" r="50" />
+      <circle class="stage" cx="220" cy="195" r="50" />
+
+      <!-- Text labels inside circles -->
+      <text x="400" y="105" text-anchor="middle" dominant-baseline="middle">Plan</text>
+      <text x="580" y="200" text-anchor="middle" dominant-baseline="middle">Develop</text>
+      <text x="650" y="385" text-anchor="middle" dominant-baseline="middle">Build</text>
+      <text x="580" y="575" text-anchor="middle" dominant-baseline="middle">Test</text>
+      <text x="400" y="665" text-anchor="middle" dominant-baseline="middle">Release</text>
+      <text x="220" y="575" text-anchor="middle" dominant-baseline="middle">Deploy</text>
+      <text x="150" y="385" text-anchor="middle" dominant-baseline="middle">Operate</text>
+      <text x="220" y="200" text-anchor="middle" dominant-baseline="middle">Monitor</text>
+
+      <!-- Arrows between stages -->
+      <path class="arrow" d="M450 100 L540 170" />
+      <path class="arrow" d="M620 230 L640 330" />
+      <path class="arrow" d="M640 430 L590 530" />
+      <path class="arrow" d="M540 620 L420 620" />
+      <path class="arrow" d="M360 620 L260 570" />
+      <path class="arrow" d="M190 530 L150 430" />
+      <path class="arrow" d="M150 335 L210 230" />
+      <path class="arrow" d="M260 160 L350 95" />
+
+      <!-- Descriptions outside -->
+      <text class="label-box" x="400" y="40" text-anchor="middle" font-size="16" fill="#34495e" font-weight="700">Plan: Define goals & requirements</text>
+      <text class="label-box" x="650" y="140" text-anchor="middle">Develop: Code & version control</text>
+      <text class="label-box" x="740" y="390" text-anchor="middle">Build: Compile & package</text>
+      <text class="label-box" x="650" y="630" text-anchor="middle">Test: Automated & manual testing</text>
+      <text class="label-box" x="400" y="720" text-anchor="middle">Release: Prepare for deployment</text>
+      <text class="label-box" x="150" y="630" text-anchor="middle">Deploy: Deliver app to servers</text>
+      <text class="label-box" x="60" y="390" text-anchor="middle">Operate: Manage infrastructure</text>
+      <text class="label-box" x="150" y="140" text-anchor="middle">Monitor: Feedback & metrics</text>
+    </svg>
+  </div>
+</body>
+</html>
